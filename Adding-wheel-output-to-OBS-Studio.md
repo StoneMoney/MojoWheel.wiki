@@ -8,7 +8,7 @@
 ### <a name="local"></a> Adding as a local file
 * Check the box labeled local file
 * Click Browse
-* **WINDOWS:** Type into the navigation bar `%appdata%/MojoWheel/`
+* **WINDOWS:** Type into the [navigation bar](http://www.mutinydesign.co.uk/resources/images/basic-introduction-to-ftp/windows-explorer-window.png) `%appdata%/MojoWheel/`
 * Select `result.html` and open
 * [Continue with steps here](#continue)
 ### <a name="url"></a> Adding as a url
