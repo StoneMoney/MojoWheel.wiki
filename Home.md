@@ -1,3 +1,3 @@
 Welcome to the MojoWheel wiki!
 
-SoonTm
+Check the sidebar for various tutorials
