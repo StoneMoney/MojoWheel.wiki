@@ -1,5 +1,5 @@
 ## Adding the wheel spinner to your OBS Studio scenes
-* Make sure you have ran the program at least once before
+* Make sure you have ran the program (MojoWheel) at least once before
 * Verify you are running the latest version of OBS Studio
 * Under sources press the + button
 * Select "BrowserSource"
@@ -12,8 +12,8 @@
 * Select `result.html` and open
 * [Continue with steps here](#continue)
 ### <a name="url"></a> Adding as a url
-* Make sure the program is running currently
-* Open `localhost:8000` on your preferred web browser. NOTE: This may already be opened as it launches when the program starts
+* Make sure the program (MojoWheel) is running currently
+* Open `localhost:8000` on your preferred web browser. NOTE: This may already be opened as it launches when the program (MojoWheel) started
 * Copy the text found after OBS, for windows users it should look something similar to (if not already): `file:///C:\AppData\Roaming\MojoWheel\result.html`
 * Paste it into the URL box
 * [Continue with steps here](#continue)
