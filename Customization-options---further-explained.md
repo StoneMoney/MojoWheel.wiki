@@ -2,6 +2,14 @@
 <tbody>
 <tr style="height: 51px;">
 <td style="height: 51px;" width="312">
+<p>Use old animation</p>
+</td>
+<td style="height: 51px;" width="312">
+<p>Enable to use the old animation which is less smooth</p>
+</td>
+</tr>
+<tr style="height: 51px;">
+<td style="height: 51px;" width="312">
 <p>Backgroundcolor</p>
 </td>
 <td style="height: 51px;" width="312">
